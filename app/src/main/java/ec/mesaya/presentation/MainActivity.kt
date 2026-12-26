@@ -13,9 +13,7 @@ import androidx.core.view.isVisible
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import ec.mesaya.data.ReservasEnMemoria
+import ec.mesaya.fabricaReservas
 import ec.mesaya.databinding.PrincipalBinding
 import ec.mesaya.domain.Reserva
 import java.time.LocalDate
@@ -26,7 +24,7 @@ import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     private val modelo by viewModels<ReservasViewModel> {
-        viewModelFactory { initializer { ReservasViewModel(ReservasEnMemoria()) } }
+        fabricaReservas
     }
     private lateinit var vista: PrincipalBinding
     private val adaptador = AdaptadorReservas(::confirmar)
