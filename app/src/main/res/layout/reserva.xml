@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/tarjeta" android:padding="16dp">
+    <TextView android:id="@+id/restaurante" style="@style/Titulo" android:textSize="22sp"/>
+    <TextView android:id="@+id/detalle" style="@style/Texto"/>
+    <Button android:id="@+id/cancelar" style="@style/Secundario" android:text="Cancelar reserva" android:textColor="#983B24"/>
+</LinearLayout>

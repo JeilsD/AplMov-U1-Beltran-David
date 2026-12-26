@@ -3,6 +3,7 @@ apply plugin: 'org.jetbrains.kotlin.android'
 
 android {
     namespace 'ec.mesaya'
+    buildFeatures { viewBinding true }
     compileSdk 35
     defaultConfig {
         applicationId 'ec.mesaya'
