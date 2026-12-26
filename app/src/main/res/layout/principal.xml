@@ -1,0 +1,36 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingVertical="8dp">
+        <TextView style="@style/Titulo" android:text="MesaYa" android:textSize="23sp"
+            android:drawableStart="@drawable/mesa" android:gravity="center_vertical" android:drawablePadding="10dp"/>
+        <TextView android:id="@+id/aviso" style="@style/Texto" android:background="@drawable/suave"
+            android:padding="10dp" android:accessibilityLiveRegion="polite" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/listado" android:orientation="vertical"
+            android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView style="@style/Titulo" android:text="Mis reservas"/>
+            <ListView android:id="@+id/lista" android:layout_width="match_parent" android:layout_height="0dp"
+                android:layout_weight="1" android:divider="@android:color/transparent" android:dividerHeight="12dp"/>
+            <TextView android:id="@+id/vacio" style="@style/Texto" android:layout_height="0dp"
+                android:layout_weight="1" android:gravity="center" android:lineSpacingExtra="5dp"
+                android:text="Aún no tienes reservas.\nElige un restaurante y una hora para empezar."/>
+            <Button android:id="@+id/nueva" style="@style/Accion" android:text="+  Nueva reserva"/>
+        </LinearLayout>
+        <ScrollView android:id="@+id/formulario" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView style="@style/Titulo" android:text="Nueva reserva"/>
+                <TextView style="@style/Texto" android:text="Restaurante" android:labelFor="@id/nombre"/>
+                <EditText android:id="@+id/nombre" style="@style/Texto" android:hint="Ej. La Terraza" android:inputType="textCapWords" android:maxLength="55" android:minHeight="48dp"/>
+                <TextView style="@style/Texto" android:text="Personas" android:labelFor="@id/personas"/>
+                <EditText android:id="@+id/personas" style="@style/Texto" android:inputType="number" android:maxLength="3" android:minHeight="48dp" android:text="2"/>
+                <TextView style="@style/Texto" android:text="Fecha y hora"/>
+                <Button android:id="@+id/dia" style="@style/Secundario"/>
+                <Button android:id="@+id/hora" style="@style/Secundario"/>
+                <TextView style="@style/Texto" android:text="Puedes cancelar si faltan más de 2 horas." android:paddingVertical="10dp"/>
+                <Button android:id="@+id/guardar" style="@style/Accion" android:text="Guardar reserva"/>
+                <Button android:id="@+id/volver" style="@style/Secundario" android:text="Volver"/>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

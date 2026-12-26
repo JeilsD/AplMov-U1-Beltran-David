@@ -3,6 +3,7 @@ apply plugin: 'org.jetbrains.kotlin.android'
 
 android {
     namespace 'ec.mesaya'
+    buildFeatures { viewBinding true }
     compileSdk 35
     defaultConfig {
         applicationId 'ec.mesaya'
@@ -20,9 +21,6 @@ android {
         unitTests.includeAndroidResources = true
         unitTests.all {
             systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
-            if (System.getenv('ROBOLECTRIC_JARS')) {
-                systemProperty 'robolectric.dependency.dir', System.getenv('ROBOLECTRIC_JARS')
-            }
         }
     }
 }
