@@ -3,7 +3,7 @@
     android:orientation="vertical" android:fitsSystemWindows="true">
     <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
         android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingVertical="8dp">
-        <TextView style="@style/Titulo" android:text="MesaYa" android:textSize="23sp"
+        <TextView style="@style/Marca" android:text="MesaYa" android:textSize="23sp"
             android:drawableStart="@drawable/mesa" android:gravity="center_vertical" android:drawablePadding="10dp"/>
         <TextView android:id="@+id/aviso" style="@style/Texto" android:background="@drawable/suave"
             android:padding="10dp" android:accessibilityLiveRegion="polite" android:visibility="gone"/>

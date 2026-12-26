@@ -1,0 +1,6 @@
+<resources>
+    <style name="Marca" parent="Titulo">
+        <item name="android:visibility">gone</item>
+    </style>
+    <dimen name="margenVerticalTitulo">2dp</dimen>
+</resources>
